@@ -1,0 +1,13 @@
+{
+  "name": "vietnamese-military-chess-ai",
+  "description": "A JavaScript game AI with multi-action alpha-beta search, a rules engine and reproducible benchmarks.",
+  "main": "src/duel/bot.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true,
+  "scripts": {
+    "test": "node tests/run.cjs",
+    "benchmark": "node tools/measure.cjs"
+  }
+}

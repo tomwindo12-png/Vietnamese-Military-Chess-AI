@@ -1,0 +1,72 @@
+{
+  "node": "v24.24.0",
+  "platform": "win32",
+  "arch": "x64",
+  "position": "initial",
+  "acceleration": false,
+  "rows": [
+    {
+      "trial": 1,
+      "budgetMs": 500,
+      "searchMs": 505,
+      "nodes": 234496,
+      "depth": 5
+    },
+    {
+      "trial": 1,
+      "budgetMs": 2000,
+      "searchMs": 2007,
+      "nodes": 1443584,
+      "depth": 6
+    },
+    {
+      "trial": 1,
+      "budgetMs": 5000,
+      "searchMs": 5008,
+      "nodes": 4050176,
+      "depth": 6
+    },
+    {
+      "trial": 2,
+      "budgetMs": 2000,
+      "searchMs": 2004,
+      "nodes": 1285632,
+      "depth": 6
+    },
+    {
+      "trial": 2,
+      "budgetMs": 5000,
+      "searchMs": 5004,
+      "nodes": 4113152,
+      "depth": 6
+    },
+    {
+      "trial": 2,
+      "budgetMs": 500,
+      "searchMs": 503,
+      "nodes": 253952,
+      "depth": 5
+    },
+    {
+      "trial": 3,
+      "budgetMs": 5000,
+      "searchMs": 5004,
+      "nodes": 3577856,
+      "depth": 6
+    },
+    {
+      "trial": 3,
+      "budgetMs": 500,
+      "searchMs": 506,
+      "nodes": 264960,
+      "depth": 5
+    },
+    {
+      "trial": 3,
+      "budgetMs": 2000,
+      "searchMs": 2005,
+      "nodes": 1448704,
+      "depth": 6
+    }
+  ]
+}
